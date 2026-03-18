@@ -1,0 +1,21 @@
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+build/
+nbproject/
+# Ignorar el archivo de configuración del editor (indentación, etc) si es personal
+.nb-conf
+
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,1 @@
+console.log("Si ves esto, Node funciona en tu Phenom II");
